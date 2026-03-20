@@ -1,2 +1,3 @@
-# next-file-sharing-kx2s
-Automated issue comment bot repository
+# Next File Sharing Kx2S
+
+Automated issue comment bot repository.
